@@ -14,7 +14,7 @@ and open <http://localhost:1313/>.
 
 ## Deployment
 
-Every push to `main` runs `.github/workflows/hugo.yml`, which builds the site and deploys it to GitHub Pages. The repository's Pages source is "GitHub Actions".
+Every push to `main` runs `.github/workflows/hugo.yml`, which builds the site and deploys it to GitHub Pages. A pull request only builds the site. The repository's Pages source is "GitHub Actions".
 
 ## Shared content
 
