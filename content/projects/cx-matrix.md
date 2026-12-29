@@ -6,5 +6,5 @@ weight: 4
 ---
 
 - Compile-time matrix math in C++17 via `constexpr`.
-- Single-header library plus a CMake build, with correctness demonstrated on Compiler Explorer.
+- Header-only library with a CMake build. A Compiler Explorer demo multiplies matrices at compile time.
 - Apache-2.0 licence.

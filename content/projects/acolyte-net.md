@@ -6,5 +6,5 @@ weight: 2
 ---
 
 - A helper library of extension methods for everyday .NET code.
-- Published as a NuGet package, with AppVeyor CI on two branches and FOSSA licence scanning.
+- Published on NuGet, with GitHub Actions CI and FOSSA licence scanning.
 - Apache-2.0 licence.
